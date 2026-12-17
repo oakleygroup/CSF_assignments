@@ -1,0 +1,1321 @@
+   This run of MOLCAS is using the pymolcas driver
+
+                             OPE
+                             OPE          NMOL  CASOP  ENMOLC A   SO
+                 OPE        NMOLC        AS  OP EN  MO LC     AS  OP
+                OPENM       OL CA        SO  PE NM  OL CA     SOP EN
+                OP EN      MO   LC       AS  OP ENMOL  CASO   PENMOL
+                OP  EN     MO   LC       AS  OP EN     MO     LC ASO
+               OP   E  NMOL  C  AS       OP  EN MO     LC     AS  OP
+               OP  E   NMO   LC AS        OPEN  MO     LCASOP EN   M
+               O  PEN   MO  LCA  SO
+            OPE   NMO   L   CAS    OP
+        OPENMOL  CASOP     ENMOL   CASOPE
+     OPENMOLCA   SOPENMOLCASOPEN   MOLCASOPE
+    OPENMOLCAS   OP           EN   MOL    CAS
+    OPENMOLCAS       OP  ENM        O     LCA
+    OPENMOLCAS    OPEN  MOLCASO     P  E  NMO
+    OPENMOLCAS     OP               E  N  MOL
+    OPENMOLCA   SO           PENM   O  L  CAS    OPEN    MO    LCAS
+    OPENMOLCA   SOP           ENM   O  L  CAS   OP  EN  MOLC  AS   O
+    OPENMOLCA   SOPE           NM      O  LCA   S      OP  EN MO
+    OPENMOLC                AS         O  PEN   M      OL  CA  SOPE
+    OPENMO        LCASOPE  NMOL        C  ASO   P      ENMOLC     AS
+    OPE     NMO      LCA  SO     P     E   NM   OL  CA SO  PE N   MO
+          OPENMOLCA            SOPE   NMO        LCAS  O    P  ENMO
+     OPENMOLCASOPENMOLCASOPENMOLCASOPENMOLCA
+        OPENMOLCASOPENMOLCASOPENMOLCASOPE
+            OPENMOLCASOPENMOLCASOPENM
+               OPENMOLCASOPENMOLCA        version: 1401e372e-dirty
+                   OPENMOLCASO
+                       OPE                tag:
+
+ OpenMolcas is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Lesser General Public License version 2.1.
+ OpenMolcas is distributed in the hope that it will be useful, but it
+ is provided "as is" and without any express or implied warranties.
+ For more details see the full text of the license in the file
+ LICENSE or in <http://www.gnu.org/licenses/>.
+
+                 Copyright (C) The OpenMolcas Authors
+           For the author list and the recommended citation,
+                   consult the file CONTRIBUTORS.md
+
+           *************************************************
+           * pymolcas version py2.29                       *
+           *   build c0481229b6f3f65ed2c83878be511d3d      *
+           *   (after the EMIL interpreter by V. Veryazov) *
+           *************************************************
+
+configuration info
+------------------
+Host name: login2.csf3.man.alces.network (Linux)
+C Compiler ID: GNU
+C flags: -std=gnu99 -fopenmp
+Fortran Compiler ID: GNU
+Fortran flags: -fno-aggressive-loop-optimizations -cpp -fdefault-integer-8 -fopenmp
+Definitions: _MOLCAS_;_I8_;_LINUX_;_MOLCAS_MPP_;_SCALAPACK_;_GA_
+Parallel: ON (GA=ON)
+
+
+   ---------------------------------------------------------------------------------------
+  |
+  |           Project: cl4_RASSCF_s1s1
+  |    Submitted from: /mnt/iusers01/fse-ugpgt01/chem02/e54696fm/cl4_model/cl4_RASSCF_s1s1
+  |      Scratch area: /scratch/e54696fm/cl4_model/cl4_RASSCF_s1s1
+  |   Save outputs to: /mnt/iusers01/fse-ugpgt01/chem02/e54696fm/cl4_model/cl4_RASSCF_s1s1
+  |            Molcas: /mnt/chem01-rds/OakleyRDS/software/csf3/openmolcas/24.06
+  |
+  | Scratch area is NOT empty
+  |
+  |    MOLCAS_DRIVER = /mnt/chem01-rds/OakleyRDS/software/csf3/openmolcas/24.06/pymolcas
+  |    MOLCAS_MOLDEN = ON
+  |    MOLCAS_NPROCS = 1
+  |     MOLCAS_PRINT = 2
+  |    MOLCAS_SOURCE = /mnt/chem01-rds/OakleyRDS/software/csf3/openmolcas/24.06
+  | MOLCAS_STRUCTURE = 0
+  |   MOLCAS_THREADS = 1
+  |
+   ---------------------------------------------------------------------------------------
+
+++ ---------   Input file   ---------
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.OneRel $Project.OneRel
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.RunFile $Project.RunFile
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.OneInt $Project.OneInt
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChDiag $Project.ChDiag
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChMap $Project.ChMap
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChRed $Project.ChRed
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChRst $Project.ChRst
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec1 $Project.ChVec1
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec2 $Project.ChVec2
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec3 $Project.ChVec3
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec4 $Project.ChVec4
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec5 $Project.ChVec5
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec6 $Project.ChVec6
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec7 $Project.ChVec7
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec8 $Project.ChVec8
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.NqGrid $Project.NqGrid
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/GoodOrbs.RasOrb GoodOrbs.RasOrb
+
+&RASSCF
+  FileOrb = GoodOrbs.RasOrb
+  supsym
+  1
+    2 24 25
+  0
+  0
+  1
+    1 7
+  0
+  1
+    1 6
+  1
+    1 6
+  0
+  spin = 1
+  symm = 1
+  CiRoot= 1 1 1
+  Nactel = 10 1 0
+  RAS2= 0 2 2 0 2 0 0 1
+  RAS1= 2 0 0 1 0 1 1 0
+  INACTIVE = 23 15 15 6 14 5 5 1
+
+>>> COPY $Project.rasscf.h5 s1s1.h5
+
+>>> COPY $Project.JobIph JOB001
+
+-- ----------------------------------
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.OneRel cl4_RASSCF_s1s1.OneRel
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.RunFile cl4_RASSCF_s1s1.RunFile
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.OneInt cl4_RASSCF_s1s1.OneInt
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChDiag cl4_RASSCF_s1s1.ChDiag
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChMap cl4_RASSCF_s1s1.ChMap
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChRed cl4_RASSCF_s1s1.ChRed
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChRst cl4_RASSCF_s1s1.ChRst
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec1 cl4_RASSCF_s1s1.ChVec1
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec2 cl4_RASSCF_s1s1.ChVec2
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec3 cl4_RASSCF_s1s1.ChVec3
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec4 cl4_RASSCF_s1s1.ChVec4
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec5 cl4_RASSCF_s1s1.ChVec5
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec6 cl4_RASSCF_s1s1.ChVec6
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec7 cl4_RASSCF_s1s1.ChVec7
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.ChVec8 cl4_RASSCF_s1s1.ChVec8
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/cl4_ini_RASSCF.NqGrid cl4_RASSCF_s1s1.NqGrid
+
+>>> COPY /scratch/e54696fm/cl4_model/cl4_ini_RASSCF/GoodOrbs.RasOrb GoodOrbs.RasOrb
+
+--- Start Module: rasscf at Sun Dec  6 21:17:50 2026 ---
+
+()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()
+
+                                              &RASSCF
+
+                       only a single process is used, running in SERIAL mode
+                       available to each process: 4.0 GB of memory, 1 thread
+                                            pid: 150053
+()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()
+
+
+      Header of the ONEINT file:
+      --------------------------
+      
+      Integrals generated by Gateway/Seward, Sun Dec  6 15:24:05 2026
+
+
+      OrdInt status: non-squared
+
+
+      Cartesian coordinates in Angstrom:
+      -----------------------------------------------------
+      No.  Label        X            Y            Z        
+      -----------------------------------------------------
+       1   U1         0.00000000   0.00000000   0.00000000
+       2   CL2       -2.67841000   0.00000000   0.00000000
+       3   O3         0.00000000   0.00000000  -1.77113000
+       4   CL4        0.00000000  -2.67841000   0.00000000
+       5   CL2        2.67841000   0.00000000   0.00000000
+       6   O3         0.00000000   0.00000000   1.77113000
+       7   CL4        0.00000000   2.67841000   0.00000000
+      -----------------------------------------------------
+      Nuclear repulsion energy = 2083.26860912
+
+++    Wave function specifications:
+      -----------------------------
+
+      Number of closed shell electrons         168
+      Number of electrons in active shells      10
+      Max number of holes in RAS1 space          1
+      Max nr of electrons in RAS3 space          0
+      Number of inactive orbitals               84
+      Number of active orbitals                 12
+      Number of secondary orbitals             406
+      Spin quantum number                      0.0
+      State symmetry                             1
+--
+
+++    Orbital specifications:
+      -----------------------
+
+      Symmetry species                           1   2   3   4   5   6   7   8
+                                                ag b3u b2u b1g b1u b2g b3g  au
+      Frozen orbitals                            0   0   0   0   0   0   0   0
+      Inactive orbitals                         23  15  15   6  14   5   5   1
+      Active orbitals                            2   2   2   1   2   1   1   1
+      RAS1 orbitals                              2   0   0   1   0   1   1   0
+      RAS2 orbitals                              0   2   2   0   2   0   0   1
+      RAS3 orbitals                              0   0   0   0   0   0   0   0
+      Secondary orbitals                        78  59  59  41  59  41  41  28
+      Deleted orbitals                           0   0   0   0   0   0   0   0
+      Number of basis functions                103  76  76  48  75  47  47  30
+--
+
+++    CI expansion specifications:
+      ----------------------------
+
+      Number of CSFs                             1
+      Number of determinants                     1
+      Number of root(s) required                 1
+      Root chosen for geometry opt.              1
+      CI root used                               1
+         
+      highest root included in the CI            1
+      max. size of the explicit Hamiltonian      1
+--
+
+++    Optimization specifications:
+      ----------------------------
+
+      RASSCF algorithm: LK Cholesky
+      Maximum number of macro iterations       200
+      Maximum number of SX iterations          100
+      Threshold for RASSCF energy            1.000E-08
+      Threshold for max MO rotation          1.000E-01
+      Threshold for max BLB element          1.000E-04
+      Level shift parameter                  5.000E-01
+      Make Quasi-Newton update
+      Supersymmetry is used to disable selected orbital rotations
+      Supersymmetry vector for symmetry species  1
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  1  1  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0
+      Supersymmetry vector for symmetry species  4
+        0  0  0  0  0  0  1  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+      Supersymmetry vector for symmetry species  6
+        0  0  0  0  0  1  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+      Supersymmetry vector for symmetry species  7
+        0  0  0  0  0  1  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+--
+
+      The MO-coefficients are taken from the file:
+      GoodOrbs.RasOrb
+      Title: RASSCF average (pseudo-natural) orbitals                                      
+
+      Total molecular charge   -2.00
+
+      ************************************************************************************************************************
+      *                                                                                                                      *
+      *                                            Wave function control section                                             *
+      *                                                                                                                      *
+      ************************************************************************************************************************
+
+
+                                         RASSCF iterations: Energy and convergence statistics
+                                         ----------------------------------------------------
+
+      Iter CI   SX   CI       RASSCF       Energy    max ROT     max BLB   max BLB  Level Ln srch  Step   QN   Walltime
+          iter iter root      energy       change     param      element    value   shift minimum  type update hh:mm:ss
+ Nr of preliminary CI iterations:   1
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  1, orbital p=  24 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+  Warning: In symmetry  1, orbital p=  25 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  2, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  2, orbital p=  17 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  3, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  3, orbital p=  17 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  4, orbital p=   7 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  5, orbital p=  15 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  5, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  6, orbital p=   6 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  7, orbital p=   6 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  8, orbital p=   2 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+      Total energies have been shifted. Add               -29000.00 au
+        1   1    1    1  -943.85431754    0.00E+00   0.00E+00   12  15 5 -1.16E-10   0.50   0.00    SX    NO    0:00:09
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  1, orbital p=  24 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+  Warning: In symmetry  1, orbital p=  25 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  2, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  2, orbital p=  17 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  3, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  3, orbital p=  17 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  4, orbital p=   7 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  5, orbital p=  15 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  5, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  6, orbital p=   6 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  7, orbital p=   6 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  8, orbital p=   2 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+        2   1    1    1  -943.85431754   -5.68E-10   0.00E+00   12  15 5 -1.16E-10   0.50   0.00    SX    NO    0:00:05
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  1, orbital p=  24 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+  Warning: In symmetry  1, orbital p=  25 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  2, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  2, orbital p=  17 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  3, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  3, orbital p=  17 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  4, orbital p=   7 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  5, orbital p=  15 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  5, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  6, orbital p=   6 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  7, orbital p=   6 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  8, orbital p=   2 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+        3   1    1    1  -943.85431754    1.16E-10   0.00E+00   12  15 5 -1.16E-10   0.50   0.00    SX    NO    0:00:05
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  1, orbital p=  24 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+  Warning: In symmetry  1, orbital p=  25 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  2, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  2, orbital p=  17 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  3, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  3, orbital p=  17 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  4, orbital p=   7 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  5, orbital p=  15 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+  Warning: In symmetry  5, orbital p=  16 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  6, orbital p=   6 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  7, orbital p=   6 has diagonal density matrix element D(p,p) close to two. (2 - D(p,p))=  0.000000E+00
+ ###############################################################################
+ ###############################################################################
+ ###                                                                         ###
+ ###                                                                         ###
+ ###    WARNING: Problems in orbital optimization.                           ###
+ ###                                                                         ###
+ ###                                                                         ###
+ ###############################################################################
+ ###############################################################################
+  Warning: In symmetry  8, orbital p=   2 has diagonal density matrix element D(p,p) close to zero. D(p,p)=  0.000000E+00
+        4   1    1    1  -943.85431754    1.46E-11   0.00E+00   12  15 5 -1.16E-10   0.50   0.00    SX    NO    0:00:05
+      Convergence after  4 iterations
+        5   1    1    1  -943.85431754   -4.37E-11   0.00E+00   12  15 5 -1.16E-10   0.50   0.00    SX    NO    0:00:05
+
+      ************************************************************************************************************************
+                                                      Wave function printout:
+                       occupation of active orbitals, and spin coupling of open shells (u,d: Spin up or down)
+      ************************************************************************************************************************
+
+      Note: transformation to natural orbitals
+      has been made, which may change the order of the CSFs.
+
+      printout of CI-coefficients larger than  0.05 for root  1
+      energy=  -29943.854318
+      conf/sym  114672233558     Coeff  Weight
+             1  22 2 2 2 00 00 00 0   1.00000 1.00000
+
+      Natural orbitals and occupation numbers for root  1
+      sym 1:   2.000000   2.000000
+      sym 2:   0.000000   0.000000
+      sym 3:   0.000000   0.000000
+      sym 4:   2.000000
+      sym 5:   0.000000   0.000000
+      sym 6:   2.000000
+      sym 7:   2.000000
+      sym 8:   0.000000
+
+      ************************************************************************************************************************
+      *                                                                                                                      *
+      *                                                    Final results                                                     *
+      *                                                                                                                      *
+      ************************************************************************************************************************
+
+
+++    Wave function specifications:
+      -----------------------------
+
+      Number of closed shell electrons         168
+      Number of electrons in active shells      10
+      Max number of holes in RAS1 space          1
+      Max nr of electrons in RAS3 space          0
+      Number of inactive orbitals               84
+      Number of active orbitals                 12
+      Number of secondary orbitals             406
+      Spin quantum number                      0.0
+      State symmetry                             1
+--
+
+++    Orbital specifications:
+      -----------------------
+
+      Symmetry species                           1   2   3   4   5   6   7   8
+                                                ag b3u b2u b1g b1u b2g b3g  au
+      Frozen orbitals                            0   0   0   0   0   0   0   0
+      Inactive orbitals                         23  15  15   6  14   5   5   1
+      Active orbitals                            2   2   2   1   2   1   1   1
+      RAS1 orbitals                              2   0   0   1   0   1   1   0
+      RAS2 orbitals                              0   2   2   0   2   0   0   1
+      RAS3 orbitals                              0   0   0   0   0   0   0   0
+      Secondary orbitals                        78  59  59  41  59  41  41  28
+      Deleted orbitals                           0   0   0   0   0   0   0   0
+      Number of basis functions                103  76  76  48  75  47  47  30
+--
+
+++    CI expansion specifications:
+      ----------------------------
+
+      Number of CSFs                             1
+      Number of determinants                     1
+      Number of root(s) required                 1
+      CI root used                               1
+      highest root included in the CI            1
+      Root passed to geometry opt.               1
+--
+
+++    Final optimization conditions:
+      ------------------------------
+
+      Average CI energy                          -29943.85431754
+      RASSCF energy for state  1                 -29943.85431754
+      Super-CI energy                                 0.00000000
+      RASSCF energy change                           -0.00000000
+      Max change in MO coefficients               0.000E+00
+      Max non-diagonal density matrix element     0.000E+00
+      Maximum BLB matrix element                 -1.156E-10
+      (orbital pair  12,  15 in symmetry   5)
+      Norm of electronic gradient            4.361E-10
+      Supersymmetry has been used to disable selected orbital rotations
+      Supersymmetry vector for symmetry species  1
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  1  1  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0
+      Supersymmetry vector for symmetry species  4
+        0  0  0  0  0  0  1  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+      Supersymmetry vector for symmetry species  6
+        0  0  0  0  0  1  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+      Supersymmetry vector for symmetry species  7
+        0  0  0  0  0  1  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+        0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+--
+
+
+      Final state energy(ies):
+      ------------------------
+
+::    RASSCF root number  1 Total energy: -29943.85431754
+
+++    Molecular orbitals:
+      -------------------
+
+      Pseudonatural active orbitals and approximate occupation numbers
+
+
+      MOLECULAR ORBITALS FOR SYMMETRY SPECIES 1: ag 
+
+      INDEX  ENERGY  OCCUPATION COEFFICIENTS ...
+          1-4260.2494    2.0000                                                                                                           
+                 1 U1     1s     ( 1.0000)
+          2 -804.2245    2.0000                                                                                                           
+                 2 U1     2s     ( 1.0000)
+          3 -206.2822    2.0000                                                                                                           
+                 3 U1     3s     ( 1.0000)
+          4   -0.2057    2.0000                                                                                                           
+                21 U1     6d2+   (-0.2628)  41 CL2    3px    (-0.6291)  87 CL4    3py    ( 0.6295)
+          5   -0.1944    2.0000                                                                                                           
+                 6 U1     6s     (-0.3168)  41 CL2    3px    ( 0.6073)  63 O3     2pz    ( 0.3777)  87 CL4    3py    ( 0.6068)
+      
+          6 -104.8738    2.0000                                                                                                           
+                80 CL4    1s     ( 0.9964)
+          7 -104.8738    2.0000                                                                                                           
+                34 CL2    1s     ( 0.9964)
+          8  -54.2713    2.0000                                                                                                           
+                 4 U1     4s     ( 1.0004)
+          9  -28.8200    2.0000                                                                                                           
+                19 U1     4d2+   ( 1.0000)
+         10  -28.7945    2.0000                                                                                                           
+                12 U1     4d0    ( 1.0000)
+         11  -20.3155    2.0000                                                                                                           
+                58 O3     1s     ( 1.0003)
+         12  -12.5889    2.0000                                                                                                           
+                 5 U1     5s     ( 1.0046)
+         13  -10.2931    2.0000                                                                                                           
+                35 CL2    2s     (-0.1563)  81 CL4    2s     ( 0.9869)
+         14  -10.2931    2.0000                                                                                                           
+                35 CL2    2s     ( 0.9868)  81 CL4    2s     ( 0.1562)
+         15   -7.6945    2.0000                                                                                                           
+                86 CL4    2py    ( 0.9991)
+         16   -7.6945    2.0000                                                                                                           
+                40 CL2    2px    ( 0.9991)
+         17   -4.1471    2.0000                                                                                                           
+                13 U1     5d0    ( 0.9974)
+         18   -4.1250    2.0000                                                                                                           
+                20 U1     5d2+   ( 0.9991)
+         19   -2.0354    2.0000                                                                                                           
+                 6 U1     6s     ( 0.9118)   7 U1     7s     (-0.1003)  59 O3     2s     ( 0.1244)
+         20   -1.0034    2.0000                                                                                                           
+                 6 U1     6s     (-0.2967)  14 U1     6d0    ( 0.1212)  59 O3     2s     ( 0.9404)  63 O3     2pz    ( 0.1088)
+      
+         21   -0.7601    2.0000                                                                                                           
+                36 CL2    3s     ( 0.6896)  82 CL4    3s     ( 0.6900)
+         22   -0.7557    2.0000                                                                                                           
+                36 CL2    3s     (-0.6977)  82 CL4    3s     ( 0.6974)
+         23   -0.2893    2.0000                                                                                                           
+                 6 U1     6s     (-0.1944)  14 U1     6d0    ( 0.3244)  41 CL2    3px    (-0.1843)  59 O3     2s     (-0.2828)
+                63 O3     2pz    ( 0.8125)  87 CL4    3py    (-0.1843)
+         24 -135.1066    2.0000                                                                                                           
+                18 U1     3d2+   ( 1.0000)
+         25 -135.0993    2.0000                                                                                                           
+                11 U1     3d0    ( 1.0000)
+
+      MOLECULAR ORBITALS FOR SYMMETRY SPECIES 2: b3u
+
+      INDEX  ENERGY  OCCUPATION COEFFICIENTS ...
+          1 -674.8954    2.0000                                                                                                           
+                 1 U1     2px    ( 1.0000)
+          2 -169.6842    2.0000                                                                                                           
+                 2 U1     3px    ( 1.0000)
+          3 -104.8738    2.0000                                                                                                           
+                26 CL2    1s     ( 1.0000)
+          4  -42.0581    2.0000                                                                                                           
+                 3 U1     4px    ( 1.0000)
+          5  -15.0290    2.0000                                                                                                           
+                15 U1     4f3+   ( 1.0000)
+          6  -15.0069    2.0000                                                                                                           
+                10 U1     4f1+   ( 1.0000)
+          7  -10.2931    2.0000                                                                                                           
+                27 CL2    2s     ( 0.9992)
+          8   -8.6795    2.0000                                                                                                           
+                 4 U1     5px    ( 1.0011)
+          9   -7.6945    2.0000                                                                                                           
+                32 CL2    2px    ( 1.0000)
+         10   -7.6942    2.0000                                                                                                           
+                63 CL4    2px    ( 1.0000)
+         11   -0.9631    2.0000                                                                                                           
+                 5 U1     6px    (-0.8857)  28 CL2    3s     ( 0.2496)
+         12   -0.7344    2.0000                                                                                                           
+                 5 U1     6px    ( 0.3112)  28 CL2    3s     ( 0.9645)
+         13   -0.2539    2.0000                                                                                                           
+                 5 U1     6px    (-0.2159)  11 U1     5f1+   ( 0.3107)  33 CL2    3px    ( 0.1158)  50 O3     2px    ( 0.8829)
+      
+         14   -0.1589    2.0000                                                                                                           
+                 5 U1     6px    (-0.2634)  33 CL2    3px    (-0.7606)  64 CL4    3px    ( 0.5833)
+         15   -0.1490    2.0000                                                                                                           
+                 5 U1     6px    ( 0.1151)  16 U1     5f3+   (-0.1241)  33 CL2    3px    ( 0.5908)  64 CL4    3px    ( 0.7861)
+      
+         16    0.3940    0.0000                                                                                                           
+                 5 U1     6px    ( 0.3071)   6 U1     7px    ( 0.1295)   7 U1     8px    (-0.2130)   8 U1     9px    (-0.1915)
+                11 U1     5f1+   ( 0.1927)  12 U1     6f1+   ( 0.1531)  16 U1     5f3+   ( 0.9443)  17 U1     6f3+   ( 0.1203)
+                33 CL2    3px    ( 0.3288)  34 CL2    4px    ( 0.3314)  35 CL2    5px    ( 0.1027)  50 O3     2px    (-0.2208)
+                51 O3     3px    (-0.2652)  64 CL4    3px    ( 0.3092)  65 CL4    4px    ( 0.2015)
+         17    0.4401    0.0000                                                                                                           
+                 4 U1     5px    ( 0.1952)   5 U1     6px    ( 1.2829)   6 U1     7px    ( 1.9837)   8 U1     9px    (-0.2523)
+                11 U1     5f1+   ( 0.9545)  12 U1     6f1+   ( 0.3080)  13 U1     7f1+   ( 0.1522)  16 U1     5f3+   (-0.1462)
+                17 U1     6f3+   ( 0.2150)  18 U1     7f3+   ( 0.1284)  27 CL2    2s     ( 0.1848)  28 CL2    3s     ( 0.7298)
+                29 CL2    4s     ( 0.6346)  30 CL2    5s     ( 0.1868)  33 CL2    3px    ( 0.4952)  34 CL2    4px    ( 0.8562)
+                35 CL2    5px    ( 0.2431)  40 CL2    3d2+   ( 0.1746)  41 CL2    4d2+   (-0.1605)  50 O3     2px    (-1.0507)
+                51 O3     3px    (-1.0810)  52 O3     4px    (-0.2782)  54 O3     3d1+   (-0.1212)  55 O3     4d1+   (-0.1176)
+                65 CL4    4px    ( 0.1300)
+
+      MOLECULAR ORBITALS FOR SYMMETRY SPECIES 3: b2u
+
+      INDEX  ENERGY  OCCUPATION COEFFICIENTS ...
+          1 -674.8954    2.0000                                                                                                           
+                 1 U1     2py    ( 1.0000)
+          2 -169.6841    2.0000                                                                                                           
+                 2 U1     3py    ( 1.0000)
+          3 -104.8738    2.0000                                                                                                           
+                53 CL4    1s     ( 1.0000)
+          4  -42.0581    2.0000                                                                                                           
+                 3 U1     4py    ( 1.0000)
+          5  -15.0289    2.0000                                                                                                           
+                10 U1     4f3-   ( 1.0000)
+          6  -15.0069    2.0000                                                                                                           
+                15 U1     4f1-   ( 1.0000)
+          7  -10.2931    2.0000                                                                                                           
+                54 CL4    2s     ( 0.9992)
+          8   -8.6796    2.0000                                                                                                           
+                 4 U1     5py    ( 1.0011)
+          9   -7.6945    2.0000                                                                                                           
+                59 CL4    2py    ( 1.0000)
+         10   -7.6942    2.0000                                                                                                           
+                26 CL2    2py    ( 1.0000)
+         11   -0.9631    2.0000                                                                                                           
+                 5 U1     6py    (-0.8858)  55 CL4    3s     ( 0.2494)
+         12   -0.7344    2.0000                                                                                                           
+                 5 U1     6py    ( 0.3112)  55 CL4    3s     ( 0.9645)
+         13   -0.2539    2.0000                                                                                                           
+                 5 U1     6py    (-0.2160)  16 U1     5f1-   ( 0.3108)  40 O3     2py    ( 0.8829)  60 CL4    3py    ( 0.1157)
+      
+         14   -0.1589    2.0000                                                                                                           
+                 5 U1     6py    ( 0.2635)  27 CL2    3py    (-0.5831)  60 CL4    3py    ( 0.7608)
+         15   -0.1490    2.0000                                                                                                           
+                 5 U1     6py    ( 0.1152)  11 U1     5f3-   ( 0.1240)  27 CL2    3py    ( 0.7861)  60 CL4    3py    ( 0.5906)
+      
+         16    0.3941    0.0000                                                                                                           
+                 5 U1     6py    ( 0.3078)   6 U1     7py    ( 0.1305)   7 U1     8py    (-0.2130)   8 U1     9py    (-0.1917)
+                11 U1     5f3-   (-0.9442)  12 U1     6f3-   (-0.1205)  16 U1     5f1-   ( 0.1930)  17 U1     6f1-   ( 0.1530)
+                27 CL2    3py    ( 0.3092)  28 CL2    4py    ( 0.2015)  40 O3     2py    (-0.2210)  41 O3     3py    (-0.2654)
+                60 CL4    3py    ( 0.3293)  61 CL4    4py    ( 0.3321)  62 CL4    5py    ( 0.1028)
+         17    0.4401    0.0000                                                                                                           
+                 4 U1     5py    ( 0.1947)   5 U1     6py    ( 1.2796)   6 U1     7py    ( 1.9791)   8 U1     9py    (-0.2510)
+                11 U1     5f3-   ( 0.1466)  12 U1     6f3-   (-0.2145)  13 U1     7f3-   (-0.1280)  16 U1     5f1-   ( 0.9545)
+                17 U1     6f1-   ( 0.3068)  18 U1     7f1-   ( 0.1516)  28 CL2    4py    ( 0.1297)  40 O3     2py    (-1.0491)
+                41 O3     3py    (-1.0784)  42 O3     4py    (-0.2776)  44 O3     3d1-   (-0.1206)  45 O3     4d1-   (-0.1172)
+                54 CL4    2s     ( 0.1844)  55 CL4    3s     ( 0.7280)  56 CL4    4s     ( 0.6332)  57 CL4    5s     ( 0.1865)
+                60 CL4    3py    ( 0.4931)  61 CL4    4py    ( 0.8536)  62 CL4    5py    ( 0.2424)  67 CL4    3d2+   (-0.1743)
+                68 CL4    4d2+   ( 0.1601)
+
+      MOLECULAR ORBITALS FOR SYMMETRY SPECIES 4: b1g
+
+      INDEX  ENERGY  OCCUPATION COEFFICIENTS ...
+          1   -0.1300    2.0000                                                                                                           
+                15 CL2    3py    (-0.7369)  36 CL4    3px    ( 0.7370)
+          2  -28.8199    2.0000                                                                                                           
+                 2 U1     4d2-   ( 1.0000)
+          3   -7.6942    2.0000                                                                                                           
+                35 CL4    2px    ( 0.9999)
+          4   -7.6942    2.0000                                                                                                           
+                14 CL2    2py    ( 0.9999)
+          5   -4.1244    2.0000                                                                                                           
+                 3 U1     5d2-   ( 1.0000)
+          6   -0.1825    2.0000                                                                                                           
+                 4 U1     6d2-   (-0.1255)  15 CL2    3py    ( 0.6509)  36 CL4    3px    ( 0.6510)
+          7 -135.1068    2.0000                                                                                                           
+                 1 U1     3d2-   ( 1.0000)
+
+      MOLECULAR ORBITALS FOR SYMMETRY SPECIES 5: b1u
+
+      INDEX  ENERGY  OCCUPATION COEFFICIENTS ...
+          1 -674.8934    2.0000                                                                                                           
+                 1 U1     2pz    ( 1.0000)
+          2 -169.6691    2.0000                                                                                                           
+                 2 U1     3pz    ( 1.0000)
+          3  -42.0296    2.0000                                                                                                           
+                 3 U1     4pz    ( 0.9999)
+          4  -20.3155    2.0000                                                                                                           
+                40 O3     1s     ( 1.0003)
+          5  -15.0171    2.0000                                                                                                           
+                15 U1     4f2+   ( 0.9994)
+          6  -15.0168    2.0000                                                                                                           
+                10 U1     4f0    ( 0.9994)
+          7   -8.6615    2.0000                                                                                                           
+                 4 U1     5pz    ( 0.9963)
+          8   -7.6941    2.0000                                                                                                           
+                62 CL4    2pz    ( 1.0000)
+          9   -7.6941    2.0000                                                                                                           
+                26 CL2    2pz    ( 1.0000)
+         10   -1.2557    2.0000                                                                                                           
+                 5 U1     6pz    (-0.5467)  41 O3     2s     ( 0.6135)  45 O3     2pz    ( 0.1693)
+         11   -0.6910    2.0000                                                                                                           
+                 5 U1     6pz    ( 0.7345)  11 U1     5f0    (-0.1314)  41 O3     2s     ( 0.8262)  45 O3     2pz    (-0.2283)
+      
+         12   -0.2478    2.0000                                                                                                           
+                 5 U1     6pz    ( 0.4154)  11 U1     5f0    (-0.6453)  27 CL2    3pz    ( 0.1784)  45 O3     2pz    ( 0.6542)
+                63 CL4    3pz    ( 0.1784)
+         13   -0.1511    2.0000                                                                                                           
+                27 CL2    3pz    (-0.7011)  63 CL4    3pz    ( 0.7013)
+         14   -0.1482    2.0000                                                                                                           
+                 5 U1     6pz    (-0.2249)  11 U1     5f0    ( 0.2007)  27 CL2    3pz    ( 0.6725)  45 O3     2pz    (-0.2124)
+                63 CL4    3pz    ( 0.6723)
+         15    0.3889    0.0000                                                                                                           
+                16 U1     5f2+   ( 0.9813)  17 U1     6f2+   ( 0.1103)  27 CL2    3pz    (-0.1675)  28 CL2    4pz    (-0.1153)
+                63 CL4    3pz    ( 0.1675)  64 CL4    4pz    ( 0.1154)
+         16    0.5231    0.0000                                                                                                           
+                 5 U1     6pz    ( 0.1783)   6 U1     7pz    (-1.7329)   7 U1     8pz    (-0.6909)   8 U1     9pz    (-0.3366)
+                11 U1     5f0    ( 0.5380)  12 U1     6f0    ( 0.2694)  13 U1     7f0    ( 0.1847)  27 CL2    3pz    ( 0.4938)
+                28 CL2    4pz    ( 0.7133)  29 CL2    5pz    ( 0.2953)  41 O3     2s     ( 0.1424)  45 O3     2pz    ( 0.8869)
+                46 O3     3pz    ( 0.4100)  63 CL4    3pz    ( 0.4936)  64 CL4    4pz    ( 0.7125)  65 CL4    5pz    ( 0.2949)
+      
+
+      MOLECULAR ORBITALS FOR SYMMETRY SPECIES 6: b2g
+
+      INDEX  ENERGY  OCCUPATION COEFFICIENTS ...
+          1   -0.1434    2.0000                                                                                                           
+                15 CL2    3pz    ( 0.9792)  28 O3     2px    (-0.2904)
+          2  -28.8030    2.0000                                                                                                           
+                 2 U1     4d1+   ( 1.0000)
+          3   -7.6941    2.0000                                                                                                           
+                14 CL2    2pz    ( 1.0000)
+          4   -4.1277    2.0000                                                                                                           
+                 3 U1     5d1+   ( 0.9992)
+          5   -0.2955    2.0000                                                                                                           
+                 4 U1     6d1+   (-0.2189)  15 CL2    3pz    ( 0.2042)  28 O3     2px    ( 0.8331)
+          6 -135.1006    2.0000                                                                                                           
+                 1 U1     3d1+   ( 1.0000)
+
+      MOLECULAR ORBITALS FOR SYMMETRY SPECIES 7: b3g
+
+      INDEX  ENERGY  OCCUPATION COEFFICIENTS ...
+          1   -0.1434    2.0000                                                                                                           
+                21 O3     2py    (-0.2903)  35 CL4    3pz    ( 0.9792)
+          2  -28.8030    2.0000                                                                                                           
+                 2 U1     4d1-   ( 1.0000)
+          3   -7.6941    2.0000                                                                                                           
+                34 CL4    2pz    ( 1.0000)
+          4   -4.1277    2.0000                                                                                                           
+                 3 U1     5d1-   ( 0.9992)
+          5   -0.2955    2.0000                                                                                                           
+                 4 U1     6d1-   (-0.2189)  21 O3     2py    ( 0.8332)  35 CL4    3pz    ( 0.2043)
+          6 -135.1006    2.0000                                                                                                           
+                 1 U1     3d1-   ( 1.0000)
+
+      MOLECULAR ORBITALS FOR SYMMETRY SPECIES 8: au 
+
+      INDEX  ENERGY  OCCUPATION COEFFICIENTS ...
+          1  -15.0173    2.0000                                                                                                           
+                 1 U1     4f2-   ( 1.0000)
+          2    0.3869    0.0000                                                                                                           
+                 2 U1     5f2-   ( 0.9760)   3 U1     6f2-   ( 0.1099)
+--
+
+      Von Neumann Entropy (Root   1) = -0.00000
+
+
+      Mulliken population analysis for root number:  1
+      -----------------------------------------------
+
+
+++    Molecular charges:
+      ------------------
+
+      Mulliken charges per centre and basis function type
+      ---------------------------------------------------
+
+                U1      CL2     O3      CL4   
+      1s       2.0000  2.0000  2.0007  2.0000
+      2s       2.0000  1.9988  1.9583  1.9988
+      2px      2.0000  2.0000  1.6785  2.0000
+      2pz      2.0000  2.0000  1.4233  2.0000
+      2py      2.0000  2.0000  1.6785  2.0000
+      3s       2.0000  1.9835  0.0084  1.9835
+      3px      2.0000  1.8176  0.0045  1.9440
+      3pz      2.0000  1.9749 -0.0058  1.9749
+      3py      2.0000  1.9439  0.0045  1.8176
+      4s       2.0007  0.0062  0.0057  0.0062
+      3d2+     2.0000  0.0056  0.0008  0.0056
+      3d1+     2.0000  0.0026  0.0141  0.0001
+      3d0      2.0000  0.0022  0.0103  0.0022
+      3d1-     2.0000  0.0001  0.0141  0.0026
+      3d2-     2.0000  0.0021  0.0002  0.0021
+      4px      2.0001  0.0026  0.0021  0.0017
+      4pz      1.9998  0.0030  0.0003  0.0030
+      4py      2.0001  0.0017  0.0021  0.0026
+      5s       2.0092  0.0012  0.0000  0.0012
+      4d2+     2.0000  0.0020  0.0006  0.0020
+      4d1+     2.0000  0.0006  0.0037  0.0001
+      4d0      2.0001  0.0007 -0.0045  0.0007
+      4d1-     2.0000  0.0001  0.0037  0.0006
+      4d2-     2.0000  0.0005  0.0002  0.0005
+      5px      2.0022 -0.0009  0.0004 -0.0010
+      5pz      1.9928 -0.0001 -0.0024 -0.0001
+      5py      2.0022 -0.0010  0.0004 -0.0009
+      6s       1.8737 -0.0000  0.0000 -0.0000
+      4f3+     2.0000  0.0007  0.0000  0.0003
+      4f2+     2.0000  0.0003  0.0002  0.0003
+      4f1+     2.0000  0.0005  0.0023  0.0000
+      4f0      2.0000  0.0002  0.0018  0.0002
+      4f1-     2.0000  0.0000  0.0023  0.0005
+      4f2-     2.0000  0.0000  0.0000  0.0000
+      4f3-     2.0000  0.0003  0.0000  0.0007
+      5d2+     1.9979  0.0004  0.0000  0.0004
+      5d1+     1.9983  0.0002 -0.0001  0.0001
+      5d0      1.9955  0.0001 -0.0006  0.0001
+      5d1-     1.9983  0.0001 -0.0001  0.0002
+      5d2-     1.9998  0.0001  0.0001  0.0001
+      6px      1.9076  0.0001  0.0000 -0.0001
+      6pz      1.7981  0.0000  0.0000  0.0000
+      6py      1.9079 -0.0001  0.0000  0.0001
+      7s       0.0432  0.0000  0.0000  0.0000
+      5f3+     0.0609  0.0004 -0.0000  0.0002
+      5f2+     0.0214  0.0001  0.0002  0.0001
+      5f1+     0.3141  0.0002  0.0007 -0.0000
+      5f0      1.1136  0.0000 -0.0001  0.0000
+      5f1-     0.3141 -0.0000  0.0007  0.0002
+      5f2-     0.0000  0.0000  0.0000  0.0000
+      5f3-     0.0609  0.0002 -0.0000  0.0003
+      6d2+     0.3297  0.0000  0.0000  0.0000
+      6d1+     0.2991  0.0000  0.0000  0.0000
+      6d0      0.4031  0.0000  0.0000  0.0000
+      6d1-     0.2990  0.0000  0.0000  0.0000
+      6d2-     0.1238  0.0000  0.0000  0.0000
+      7px      0.0419  0.0000  0.0000  0.0000
+      7pz     -0.0106  0.0000  0.0000  0.0000
+      7py      0.0417  0.0000  0.0000  0.0000
+      5g4+     0.0035  0.0001 -0.0000  0.0001
+      5g3+     0.0009  0.0000  0.0000  0.0000
+      5g2+     0.0027  0.0001  0.0000  0.0001
+      5g1+     0.0166  0.0000  0.0002  0.0000
+      5g0      0.0129  0.0000  0.0005  0.0000
+      5g1-     0.0166  0.0000  0.0002  0.0000
+      5g2-     0.0006  0.0000 -0.0000  0.0000
+      5g3-     0.0009  0.0000  0.0000  0.0000
+      5g4-     0.0043  0.0000 -0.0000  0.0000
+      6f3+     0.0406  0.0000  0.0000  0.0000
+      6f2+     0.0204  0.0000  0.0000  0.0000
+      6f1+     0.0367  0.0000  0.0000  0.0000
+      6f0      0.0204  0.0000  0.0000  0.0000
+      6f1-     0.0367  0.0000  0.0000  0.0000
+      6f2-    -0.0000  0.0000  0.0000  0.0000
+      6f3-     0.0407  0.0000  0.0000  0.0000
+      6g4+     0.0048  0.0000  0.0000  0.0000
+      6g3+     0.0020  0.0000  0.0000  0.0000
+      6g2+     0.0042  0.0000  0.0000  0.0000
+      6g1+     0.0108  0.0000  0.0000  0.0000
+      6g0      0.0011  0.0000  0.0000  0.0000
+      6g1-     0.0108  0.0000  0.0000  0.0000
+      6g2-     0.0015  0.0000  0.0000  0.0000
+      6g3-     0.0020  0.0000  0.0000  0.0000
+      6g4-     0.0100  0.0000  0.0000  0.0000
+      6h5+     0.0006  0.0000  0.0000  0.0000
+      6h4+     0.0003  0.0000  0.0000  0.0000
+      6h3+     0.0003  0.0000  0.0000  0.0000
+      6h2+     0.0006  0.0000  0.0000  0.0000
+      6h1+     0.0030  0.0000  0.0000  0.0000
+      6h0      0.0021  0.0000  0.0000  0.0000
+      6h1-     0.0030  0.0000  0.0000  0.0000
+      6h2-    -0.0000  0.0000  0.0000  0.0000
+      6h3-     0.0003  0.0000  0.0000  0.0000
+      6h4-     0.0000  0.0000  0.0000  0.0000
+      6h5-     0.0006  0.0000  0.0000  0.0000
+      7d2+    -0.0125  0.0000  0.0000  0.0000
+      7d1+    -0.0248  0.0000  0.0000  0.0000
+      7d0      0.0871  0.0000  0.0000  0.0000
+      7d1-    -0.0249  0.0000  0.0000  0.0000
+      7d2-    -0.0196  0.0000  0.0000  0.0000
+      7f3+     0.0087  0.0000  0.0000  0.0000
+      7f2+     0.0047  0.0000  0.0000  0.0000
+      7f1+    -0.0035  0.0000  0.0000  0.0000
+      7f0      0.0117  0.0000  0.0000  0.0000
+      7f1-    -0.0035  0.0000  0.0000  0.0000
+      7f2-     0.0000  0.0000  0.0000  0.0000
+      7f3-     0.0087  0.0000  0.0000  0.0000
+      7g4+     0.0006  0.0000  0.0000  0.0000
+      7g3+     0.0006  0.0000  0.0000  0.0000
+      7g2+     0.0006  0.0000  0.0000  0.0000
+      7g1+     0.0012  0.0000  0.0000  0.0000
+      7g0      0.0003  0.0000  0.0000  0.0000
+      7g1-     0.0012  0.0000  0.0000  0.0000
+      7g2-     0.0004  0.0000  0.0000  0.0000
+      7g3-     0.0006  0.0000  0.0000  0.0000
+      7g4-     0.0029  0.0000  0.0000  0.0000
+      7h5+     0.0019  0.0000  0.0000  0.0000
+      7h4+     0.0011  0.0000  0.0000  0.0000
+      7h3+     0.0010  0.0000  0.0000  0.0000
+      7h2+     0.0023  0.0000  0.0000  0.0000
+      7h1+     0.0018  0.0000  0.0000  0.0000
+      7h0      0.0005  0.0000  0.0000  0.0000
+      7h1-     0.0018  0.0000  0.0000  0.0000
+      7h2-     0.0000  0.0000  0.0000  0.0000
+      7h3-     0.0010  0.0000  0.0000  0.0000
+      7h4-     0.0000  0.0000  0.0000  0.0000
+      7h5-     0.0019  0.0000  0.0000  0.0000
+      8s       0.0134  0.0000  0.0000  0.0000
+      8px      0.0112  0.0000  0.0000  0.0000
+      8pz     -0.0078  0.0000  0.0000  0.0000
+      8py      0.0112  0.0000  0.0000  0.0000
+      8d2+     0.0113  0.0000  0.0000  0.0000
+      8d1+     0.0015  0.0000  0.0000  0.0000
+      8d0      0.0111  0.0000  0.0000  0.0000
+      8d1-     0.0015  0.0000  0.0000  0.0000
+      8d2-    -0.0102  0.0000  0.0000  0.0000
+      8f3+     0.0004  0.0000  0.0000  0.0000
+      8f2+     0.0001  0.0000  0.0000  0.0000
+      8f1+     0.0005  0.0000  0.0000  0.0000
+      8f0      0.0032  0.0000  0.0000  0.0000
+      8f1-     0.0005  0.0000  0.0000  0.0000
+      8f2-     0.0000  0.0000  0.0000  0.0000
+      8f3-     0.0004  0.0000  0.0000  0.0000
+      9s       0.0005  0.0000  0.0000  0.0000
+      9px      0.0052  0.0000  0.0000  0.0000
+      9pz      0.0008  0.0000  0.0000  0.0000
+      9py      0.0052  0.0000  0.0000  0.0000
+      9d2+     0.0038  0.0000  0.0000  0.0000
+      9d1+     0.0002  0.0000  0.0000  0.0000
+      9d0      0.0013  0.0000  0.0000  0.0000
+      9d1-     0.0002  0.0000  0.0000  0.0000
+      9d2-    -0.0001  0.0000  0.0000  0.0000
+     10s      -0.0007  0.0000  0.0000  0.0000
+     10px     -0.0004  0.0000  0.0000  0.0000
+     10pz     -0.0005  0.0000  0.0000  0.0000
+     10py     -0.0004  0.0000  0.0000  0.0000
+      Total   89.3688 17.7522  8.8112 17.7522
+
+      N-E      2.6312 -0.7522 -0.8112 -0.7522
+
+      Total electronic charge=  178.000000
+
+      Total            charge=   -2.000000
+--
+
+
+
+      Expectation values of various properties for root number:  1
+      -----------------------------------------------------------
+
+
+++    Molecular properties:
+      ---------------------
+
+      Charge (e):
+                      =   -2.0000
+      Dipole Moment (Debye):
+      Origin of the operator (Ang)=    0.0000    0.0000    0.0000
+                   X=  0.0000E+00               Y=  0.0000E+00               Z=  0.0000E+00           Total=  0.0000E+00
+      Center of Charge (Ang)
+                     X=   -0.00000000               Y=   -0.00000000               Z=   -0.00000000
+      Quadrupole Moment (Debye*Ang):
+      Origin of the operator (Ang)=    0.0000    0.0000    0.0000
+                  XX= -1.5061E+02              XY=  0.0000E+00              XZ=  0.0000E+00              YY= -1.5061E+02
+                  YZ=  0.0000E+00              ZZ= -1.2182E+02
+      In traceless form (Debye*Ang)
+                  XX= -1.4394E+01              XY=  0.0000E+00              XZ=  0.0000E+00              YY= -1.4396E+01
+                  YZ=  0.0000E+00              ZZ=  2.8790E+01
+--
+
+
+      LoProp population analysis for root number:  1
+      -----------------------------------------------
+
+
+++    LoProp analysis:
+      ----------------
+
+
+
+++    Static properties:
+      ------------------
+
+
+      LoProp Charges per center
+
+
+                   U1       CL2      O3       CL4   
+      Nuclear     92.0000  17.0000   8.0000  17.0000
+      Electronic -88.5238 -17.8518  -9.0345 -17.8518
+
+      Total        3.4762  -0.8518  -1.0345  -0.8518
+--
+
+
+      Natural Bond Order analysis for root number:  1
+
+++    Natural Bond Order analysis
+      ---------------------------
+      Based on LoProp computed density
+      -------------------------------------------------------------------------------------
+      Atom A:Gen.  Atom B:Gen.  Bond Order
+      -------------------------------------------------------------------------------------
+      NBO located      0.973 non-bonded electrons on atom U1    :E  
+      NBO located      0.980 non-bonded electrons on atom U1    :E  
+      NBO located      1.005 non-bonded electrons on atom U1    :E  
+      NBO located      1.020 non-bonded electrons on atom U1    :E  
+      NBO located      0.998 non-bonded electrons on atom U1    :E  
+      NBO located      1.001 non-bonded electrons on atom U1    :E  
+      NBO located      0.998 non-bonded electrons on atom U1    :E  
+      NBO located      0.998 non-bonded electrons on atom U1    :E  
+      NBO located      0.998 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.001 non-bonded electrons on atom U1    :E  
+      NBO located      1.001 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      NBO located      1.000 non-bonded electrons on atom U1    :E  
+      The remaining   48.762 electrons are to be considered as diffuse
+--
+
+--
+
+ Sorry, Molden does not know how to handle
+ functions with angular momentum larger than g
+      Average orbitals are written to the RASORB file
+      Natural orbitals for root   1 are written to the RASORB.1 file
+      Spin density orbitals for root   1 are written to the SPDORB.1 file
+
+--- Stop Module: rasscf at Sun Dec  6 21:18:42 2026 /rc=_RC_ALL_IS_WELL_ ---
+*** files: cl4_RASSCF_s1s1.LprOrb cl4_RASSCF_s1s1.RasOrb.1 cl4_RASSCF_s1s1.RasOrb cl4_RASSCF_s1s1.rasscf.h5 cl4_RASSCF_s1s1.SpdOrb.1 xmldump
+    saved to directory /mnt/iusers01/fse-ugpgt01/chem02/e54696fm/cl4_model/cl4_RASSCF_s1s1
+--- Module rasscf spent 51 seconds ---
+
+>>> COPY cl4_RASSCF_s1s1.rasscf.h5 s1s1.h5
+
+>>> COPY cl4_RASSCF_s1s1.JobIph JOB001
+
+.##################.
+.# Happy landing! #.
+.##################.
+
+    Timing: Wall=51.93 User=46.04 System=2.27
