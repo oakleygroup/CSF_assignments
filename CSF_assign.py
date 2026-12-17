@@ -1,3 +1,6 @@
+# Usage: python CSF_assign.py RASSCF.out ground_state_RASSCF.out mapping.txt
+# e.g. python CSF_assign cl4_RASSCF_s1s2.out cl4_RASSCF_s1s1.out mapping.txt
+
 import argparse
 import numpy as np
 #-------------------------------------------------------------------
